@@ -2,7 +2,7 @@
 
 **[English](#english) · [Español](#español)**
 
-![Duration](https://img.shields.io/badge/duration-2h-blue)
+![Duration](https://img.shields.io/badge/duration-3h-blue)
 ![Level](https://img.shields.io/badge/level-introductory-green)
 ![Python](https://img.shields.io/badge/python-3.x-yellow)
 ![Keras](https://img.shields.io/badge/Keras%20%2F%20TensorFlow-orange)
